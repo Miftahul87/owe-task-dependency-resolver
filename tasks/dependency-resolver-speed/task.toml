@@ -3,8 +3,8 @@ schema_version = "1.1"
 artifacts = ["/app/resolver.py"]
 
 [task]
-name = "dependency-resolver-speed"
-version = "0.1.0"
+name = "OpenWorldEngineer/dependency-resolver-speed"
+version = "0.2.0"
 description = "Make a slow package dependency resolver solve hard version graphs within a time limit."
 authors = [{ name = "Miftahul87" }]
 
@@ -17,7 +17,7 @@ expert_time_estimate_hours = 4.0
 
 [metadata.scoring]
 floor = 0.0
-baseline = 0.109375
+baseline = 0.140625
 ceiling = 1.0
 
 [verifier]
